@@ -1,4 +1,4 @@
-# Casos de Teste API
+# Condições de Teste e Casos de Teste da API
 
 Este documento apresenta as condições de teste e os casos de teste mapeados para a API do DeskHub, cobrindo autenticação, gestão de mesas e reservas, com foco especial na identificação de bugs lógicos.
 

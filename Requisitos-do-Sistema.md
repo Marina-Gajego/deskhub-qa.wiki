@@ -178,32 +178,28 @@ O sistema deve possuir uma area de perfil onde o usuario consiga:
 
 ## 8. Requisitos de API
 
-### RA01. Endpoint de saude
-
-O sistema deve expor um endpoint para verificar se a API esta online.
-
-### RA02. Endpoints de autenticacao
+### RA01. Endpoints de autenticacao
 
 O sistema deve expor endpoints para:
 
 - cadastro;
 - login.
 
-### RA03. Endpoints de consulta
+### RA02. Endpoints de consulta
 
 O sistema deve expor endpoints para:
 
 - consultar mesas por data;
 - consultar reservas do usuario autenticado.
 
-### RA04. Endpoints de reservas
+### RA03. Endpoints de reservas
 
 O sistema deve expor endpoints para:
 
 - criar reserva;
 - cancelar reserva.
 
-### RA05. Endpoint de documentacao
+### RA04. Endpoint de documentacao
 
 O sistema deve expor endpoint para acesso ao JSON OpenAPI e a interface Swagger.
 

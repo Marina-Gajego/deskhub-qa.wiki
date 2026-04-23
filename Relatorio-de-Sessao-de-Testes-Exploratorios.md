@@ -8,7 +8,7 @@ Este documento registra os resultados de uma sessao de testes exploratorios base
 |:--- |:--- |
 | **Data e horario de inicio** | 22/04/2026 21:00 |
 | **Nome do testador** | Marina Gajego |
-| **Test Charter** | **Charter:** Explorar as regras de criacao de reservas e autenticacao, utilizando heuristicas de valores limites (Boundary Value) e acoes contrarias as regras de negocio para identificar falhas logicas e de UX. |
+| **Test Charter** | **Charter:** Explorar as regras de criacao de reservas e autenticacao, utilizando heuristicas de valores limites e acoes contrarias as regras de negocio para identificar falhas logicas e de UX. |
 | **Tamanho da sessao** | 30 minutos |
 
 ---

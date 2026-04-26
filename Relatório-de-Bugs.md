@@ -1,4 +1,4 @@
-# Relatorio de Bugs (Defect Log)
+# Relatorio de Bugs
 
 Este documento centraliza o reporte dos bugs logicos intencionais encontrados durante as sessoes de teste (Manuais, API e E2E) no DeskHub. O objetivo e demonstrar a capacidade de identificacao, triagem e documentacao de falhas.
 
